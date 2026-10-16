@@ -12,7 +12,7 @@ The plugin is licensed under the GNU General Public License, version 3 or later 
 The plugin is delivered digitally as a ZIP file, available for download from your Moodle Marketplace account immediately after payment.
 
 4. Price and payment
-The price is shown on the plugin page in USD and is exclusive/inclusive of applicable taxes as indicated at checkout. Payments are processed by Stripe. We do not store your card details.
+The price is shown on the plugin page in USD. Tax is calculated at checkout. Payments are processed by Stripe. We do not store your card details.
 
 5. Updates and support
 A purchase includes bug fixes and compatibility updates for the supported Moodle versions for as long as the plugin is maintained, and support by email or the public issue tracker at https://github.com/alvesker86/moodle-local_festivemoodle-issues/issues. We aim to respond within 5 business days.
